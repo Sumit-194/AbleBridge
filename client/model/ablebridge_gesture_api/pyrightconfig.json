@@ -1,0 +1,12 @@
+{
+    "pythonVersion": "3.9",
+    "pythonPlatform": "Darwin",
+    "pythonPath": "/usr/bin/python3",
+    "venvPath": "/Users/sumit/Library/Python/3.9",
+    "extraPaths": [
+        "/Users/sumit/Library/Python/3.9/lib/python/site-packages"
+    ],
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none"
+}
