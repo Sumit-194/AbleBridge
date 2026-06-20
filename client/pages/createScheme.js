@@ -50,7 +50,7 @@ function CreateScheme() {
           <form onSubmit={createSchemeFunc} className="md:col-span-3 bg-white dark:bg-gray-800/70 rounded-3xl border border-amber-100 dark:border-gray-700 shadow-xl shadow-amber-500/5 p-8 space-y-5">
             {success && (
               <div role="status" aria-live="polite" className="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 text-emerald-700 dark:text-emerald-400 text-sm flex items-center gap-2">
-                ✅ Scheme published successfully! It's now visible to all registered users.
+                ✅ Scheme published successfully! It&apos;s now visible to all registered users.
               </div>
             )}
 
